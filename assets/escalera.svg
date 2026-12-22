@@ -1,19 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 442" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
   <title id="t">La escalera de la cabra</title>
-  <desc id="d">Seis peldaños en subida: mirar, entender, elegir, fijar la prueba, cambiar poco, probar y contar. Cada uno se pasa con una condición.</desc>
-  <rect width="880" height="430" fill="#ffffff"/>
-  <g fill="none" stroke="#111111" stroke-width="3"><path d="M20 390H153V340H286V290H419V240H552V190H685V140H860"/></g>
-  <g font-size="17" font-weight="700" fill="#111111">
-    <text x="24" y="376">1 Mirar</text><text x="157" y="326">2 Entender</text><text x="290" y="276">3 Elegir</text><text x="423" y="226">4 La prueba</text><text x="556" y="176">5 Cambiar</text><text x="689" y="126">6 Probar</text>
-  </g>
-  <g font-size="13" fill="#444444">
-    <text x="24" y="410">¿Qué hay hoy,</text><text x="24" y="426">de verdad?</text>
-    <text x="163" y="362">¿Qué se verá</text><text x="163" y="379">cuando esté bien?</text>
-    <text x="296" y="312">De una a tres fichas,</text><text x="296" y="329">no la biblioteca</text>
-    <text x="429" y="262">Corrida antes</text><text x="429" y="279">de tocar nada</text>
-    <text x="562" y="212">Primero quitar,</text><text x="562" y="229">después agregar</text>
-    <text x="695" y="162">En la cosa real,</text><text x="695" y="179">con lo que faltó</text>
-  </g>
-  <text x="24" y="44" font-size="26" font-weight="700" fill="#111111">Se sube un peldaño cuando se cumple.</text>
-  <text x="24" y="72" font-size="16" fill="#444444">Si dos intentos con la misma idea fallan, se baja al 1.</text>
+  <desc id="d">Seis peldaños que suben: mirar, entender, elegir, fijar la prueba, cambiar poco, probar y contar.</desc>
+  <rect width="100%" height="100%" rx="10" fill="#fff"/>
+  <path d="M10 428V362H46V294H82V226H118V158H154V90H190V22H488" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="22" y="386" font-size="20" font-weight="700" fill="#111">1 Mirar</text><text x="22" y="408" font-size="16" fill="#333">¿Qué hay hoy, de verdad?</text>
+  <text x="58" y="318" font-size="20" font-weight="700" fill="#111">2 Entender</text><text x="58" y="340" font-size="16" fill="#333">¿Qué se verá cuando esté bien?</text>
+  <text x="94" y="250" font-size="20" font-weight="700" fill="#111">3 Elegir</text><text x="94" y="272" font-size="16" fill="#333">De una a tres fichas, no la biblioteca</text>
+  <text x="130" y="182" font-size="20" font-weight="700" fill="#111">4 Fijar la prueba</text><text x="130" y="204" font-size="16" fill="#333">Corrida antes de tocar nada</text>
+  <text x="166" y="114" font-size="20" font-weight="700" fill="#111">5 Cambiar poco</text><text x="166" y="136" font-size="16" fill="#333">Primero quitar, después agregar</text>
+  <text x="202" y="46" font-size="20" font-weight="700" fill="#111">6 Probar y contar</text><text x="202" y="68" font-size="16" fill="#333">En la cosa real, con lo que faltó</text>
 </svg>

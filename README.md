@@ -31,11 +31,11 @@ Tú pides como hablas: «mejora esto», «se ve raro», «va lento». La cabra m
 
 Una página de pastelería con 14 fallos puestos a propósito. El mismo modelo, el mismo pedido.
 
-**Sin la cabra:** encontró los 14. La respuesta empieza así de clara:
+**Sin la cabra** encontró los 14. Este es el primer problema que cuenta:
 
-> `saludo.innerHTML = 'Te recomendó ' + p.get('de');` inserta un parámetro de la URL directo como HTML. […] Si el servidor devuelve error (`400`, `500`), `fetch` no lanza excepción
+> `saludo.innerHTML = 'Te recomendó ' + p.get('de');` inserta un parámetro de la URL directo como HTML.
 
-**Con la cabra:** también encontró los 14. La respuesta empieza así:
+**Con la cabra** también encontró los 14. Este es el primer problema que cuenta:
 
 > Si el servidor rechaza el pedido, la página dice «Listo» igual y el pedido se pierde; si se corta internet no avisa nada, y tocar dos veces el botón duplica el pedido.
 
@@ -50,10 +50,10 @@ La cabra no ve más fallos que un buen modelo: hace que los entiendas. Lo técni
 ## La escalera
 
 <p align="center">
-  <img src="assets/escalera.svg" width="880" alt="Seis peldaños: 1 mirar qué hay hoy de verdad, 2 entender qué se verá cuando esté bien, 3 elegir de una a tres fichas, 4 fijar la prueba y correrla antes de tocar nada, 5 cambiar poco, primero quitar y después agregar, 6 probar en la cosa real y contar lo que faltó.">
+  <img src="assets/escalera.svg" width="560" alt="Seis peldaños: 1 mirar qué hay hoy de verdad, 2 entender qué se verá cuando esté bien, 3 elegir de una a tres fichas, 4 fijar la prueba y correrla antes de tocar nada, 5 cambiar poco, primero quitar y después agregar, 6 probar en la cosa real y contar lo que faltó.">
 </p>
 
-Cada peldaño tiene una condición, y se sube cuando se cumple. En algo chico, toda la subida toma segundos.
+Cada peldaño tiene una condición, y se sube cuando se cumple. En algo chico, toda la subida toma segundos. Si dos intentos con la misma idea fallan, se baja al 1.
 
 ## Órdenes
 
