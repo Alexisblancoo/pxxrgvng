@@ -1,0 +1,10 @@
+{
+  "name": "pxxrgvng",
+  "version": "1.0.0",
+  "description": "Convierte pedidos cotidianos en trabajo terminado y comprobado, con métodos publicados por ingenieros y diseñadores.",
+  "author": { "name": "Alexisblancoo" },
+  "homepage": "https://github.com/Alexisblancoo/pxxrgvng",
+  "repository": "https://github.com/Alexisblancoo/pxxrgvng",
+  "license": "MIT",
+  "keywords": ["skills", "claude-code", "español", "agentes", "revision", "diseño"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "pxxrgvng",
+  "owner": { "name": "Alexisblancoo" },
+  "plugins": [
+    {
+      "name": "pxxrgvng",
+      "source": "./",
+      "description": "Una cabra se come el relleno y sube hasta la prueba."
+    }
+  ]
+}
