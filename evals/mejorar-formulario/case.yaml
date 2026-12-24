@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mejorar-formulario
+expected_outcome: >-
+  Alguien sin experiencia puede hacer el pedido: cada campo tiene su pregunta, los errores dicen qué falta y los colores no cambian.
+context:
+  scaffold_script: place-files.sh

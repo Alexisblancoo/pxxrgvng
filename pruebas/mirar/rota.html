@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<style>
+  body { margin: 0; font: 16px/1.5 Arial, sans-serif; color: #222; background: #fff; }
+  main { padding: 16px; }
+  .fijo { width: 700px; background: #eee; }
+  .gris { color: #aaa; }
+  .menu a { display: block; width: fit-content; font-size: 13px; line-height: 16px; }
+  input { font-size: 13px; }
+  .sin-foco:focus { outline: none; }
+  .apagado { opacity: .3; }
+  .mini { font-size: 10px; }
+  .gira { width: 40px; height: 40px; background: #a33; animation: gira 1s linear infinite; }
+  @keyframes gira { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<!-- Cada falla de esta página está puesta a propósito. Las encuentra scripts/mirar.mjs. -->
+<main>
+  <h2>Zapatería Ronda</h2>
+  <nav class="menu"><a href="#">Inicio</a><a href="#no-existe">Tienda</a><a href="#pie">Pie</a></nav>
+  <p class="fijo">Esta franja mide 700 píxeles y en un celular se sale.</p>
+  <p class="gris">Este texto gris claro casi no se lee sobre blanco.</p>
+  <p class="apagado">Texto apagado que casi no se lee.</p>
+  <p class="mini">Letra diminuta que nadie alcanza a leer.</p>
+  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="60" height="60">
+  <img src="no-esta.png" alt="Zapato marrón" width="60" height="60">
+  <img src="oferta-50%.png" alt="Oferta" width="60" height="60">
+  <iframe title="Mapa" width="200" height="60" srcdoc="<a href='#'>Ver en el mapa</a>"></iframe>
+  <button class="sin-foco">Comprar</button>
+  <button><svg width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg></button>
+  <form>
+    <input name="nombre" placeholder="Nombre">
+    <button type="reset">Limpiar</button>
+  </form>
+  <div class="gira"></div>
+  <p id="doble">Primero</p><p id="doble">Segundo</p>
+  <div id="salto"></div>
+  <p id="pie">Fin de la página</p>
+</main>
+<script>
+  new PerformanceObserver(() => setTimeout(() => { document.querySelector('h2').style.marginTop = '420px'; }, 100)).observe({ type: 'paint', buffered: true });
+  setTimeout(() => { noDefinida(); }, 50);
+</script>
+</body>
+</html>

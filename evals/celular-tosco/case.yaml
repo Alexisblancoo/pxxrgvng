@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: celular-tosco
+expected_outcome: >-
+  La página se ve bien en celular, sin nada que se salga ni se corte, y en computadora queda idéntica.
+context:
+  scaffold_script: place-files.sh

@@ -4,9 +4,9 @@ Métodos que cada quien publicó, resumidos con nuestras palabras. Nadie de esta
 
 | Ficha | Su lente |
 |---|---|
-| [Andrej Karpathy](andrej-karpathy.md) | Mirar los datos y avanzar de lo simple a lo complejo |
+| [Andrej Karpathy](andrej-karpathy.md) | Dar la meta, desconfiar de lo supuesto y empezar por lo simple |
 | [Lauren Tan](lauren-tan.md) | Ir a fondo antes que rápido |
-| [Boris Cherny y Anthropic](boris-cherny-anthropic.md) | Plan, contexto justo y una revisión que se pueda correr |
+| [Boris Cherny y Anthropic](boris-cherny-anthropic.md) | Contexto justo y una forma de comprobar |
 | [Ryan Lopopolo y OpenAI](ryan-lopopolo-openai.md) | Preparar el entorno para que el agente acierte |
 | [Addy Osmani](addy-osmani.md) | Especificación, pedazos chicos y una persona responsable |
 | [Matt Pocock](matt-pocock.md) | Señales que se ponen rojas y piezas profundas |

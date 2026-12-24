@@ -22,11 +22,11 @@ The skill answers in your language. Its cards are in Spanish, and the ten long g
 ## The ladder
 
 1. **Look.** Open the real page, code or data.
-2. **Understand.** Name the result a person will see. Up to three questions, each with a recommended answer.
-3. **Choose.** One to three cards, never the whole library.
+2. **Understand.** Name the result a person will see. Ask only what the project cannot answer, with a recommendation.
+3. **Choose.** The card that fits best, never the whole library.
 4. **Set the check.** Run it before touching anything.
 5. **Change little.** Remove first, add second.
-6. **Prove and report.** Repeat the check on the real thing, and say what was left untested.
+6. **Prove and report.** Repeat the check on the real thing. The final message fits on a phone screen and says what was left untested.
 
 If two attempts with the same idea fail, go back to step 1.
 
@@ -36,10 +36,11 @@ If two attempts with the same idea fail, go back to step 1.
 |---|---|
 | `/pxxrgvng <anything>` | Climbs the ladder with your task |
 | `/pxxrgvng revisar <what>` | Review: tries to break it, reports what it can demonstrate, changes nothing |
-| `/pxxrgvng debatir <decision>` | Debate: opposing positions, **one** decision, and the signal that would reopen it |
+| `/pxxrgvng debatir <decision>` | Debate: **one** decision, the fact behind it, and the signal that would reopen it |
 
 ## What is inside
 
+- **Eyes.** [`mirar.mjs`](skills/pxxrgvng/scripts/mirar.mjs) opens your page on a phone and a desktop size, takes screenshots and lists what can be measured: overflow, contrast, small tap targets, dead links, keyboard focus, errors. Run it again later and it tells you what changed. It uses the Chrome, Edge, Brave or Chromium you already have, needs Node 22 or newer, and never clicks or submits anything. Its report is in Spanish.
 - **14 topic cards:** architecture, bugs, checking, agent workflow, copy and scripts, design, components, forms, accessibility, motion, speed, data, publishing and rollback, security.
 - **Published methods** from Andrej Karpathy, Lauren Tan, Boris Cherny and Anthropic, Ryan Lopopolo and OpenAI, Addy Osmani, Matt Pocock, Mitchell Hashimoto, Kent Beck and more. They are summaries with links, and [the source list](skills/pxxrgvng/fuentes.md) says how much of each text was read. Nobody named here took part in or endorses this project.
 - **Ten full guides by [Matt Pocock](https://github.com/mattpocock/skills)** (MIT).

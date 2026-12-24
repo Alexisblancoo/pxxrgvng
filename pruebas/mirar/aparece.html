@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secciones que aparecen al bajar</title>
+<style>
+  body { margin: 0; font: 18px/1.5 system-ui, sans-serif; color: #222; background: #fff; }
+  section { height: 700px; padding: 24px; opacity: 0; transition: opacity .3s; }
+  section.visto { opacity: 1; }
+  .gris { color: #bbb; }
+  .gira { width: 40px; height: 40px; background: #333; animation: gira 1s linear infinite; }
+  @keyframes gira { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<!-- Imita un equipo lento: la página se dibuja cada 200 ms y cada sección aparece recién cuando se dibuja en pantalla.
+     Cada una tiene un texto que se lee mal: si faltan casos, se saltó secciones. Se abre con #final. -->
+<main>
+  <h1>Secciones que aparecen al bajar</h1>
+  <section><p class="gris">Texto gris uno</p></section>
+  <section><p class="gris">Texto gris dos</p></section>
+  <section><p class="gris">Texto gris tres</p></section>
+  <section><p class="gris">Texto gris cuatro</p></section>
+  <section><p class="gris">Texto gris cinco</p></section>
+  <section><p class="gris">Texto gris seis</p></section>
+  <section><p class="gris">Texto gris siete</p></section>
+  <section><p class="gris">Texto gris ocho</p></section>
+  <div class="gira" id="final"></div>
+</main>
+<script>
+  window.requestAnimationFrame = (f) => setTimeout(() => f(performance.now()), 200);
+  const dibujar = () => {
+    for (const s of document.querySelectorAll('section:not(.visto)')) {
+      const c = s.getBoundingClientRect();
+      if (c.top < innerHeight && c.bottom > 0) s.classList.add('visto');
+    }
+    requestAnimationFrame(dibujar);
+  };
+  requestAnimationFrame(dibujar);
+</script>
+</body>
+</html>

@@ -12,6 +12,7 @@
 | Nielsen Norman Group | Formularios y control de la persona | [formularios](../areas/formularios.md), [publicar](../areas/publicar.md) |
 | W3C | Accesibilidad | [accesibilidad](../areas/accesibilidad.md) |
 | Equipo de Chrome | Medidas de velocidad | [velocidad](../areas/velocidad.md) |
-| Simon Willison | La trifecta letal | [seguridad](../areas/seguridad.md) |
+| Simon Willison | La trifecta letal y las pruebas que ya hay | [seguridad](../areas/seguridad.md), [comprobar](../areas/comprobar.md) |
+| Matthew Butterick | Medidas de la letra | [diseno](../areas/diseno.md) |
 | George Orwell | Escribir claro | [textos](../areas/textos.md) |
 | Emma Coats | Columna de una historia | [textos](../areas/textos.md) |

@@ -2,8 +2,8 @@
 
 Sirve para una página, un texto, un cambio de código o un plan. Es solo lectura: se arregla después, si la persona lo pide.
 
-1. **Mirar la cosa real** en celular y en computadora, o el cambio completo si es código. Para código, usa también [code-review](../matt/code-review/GUIA.md).
-2. **Abrir las fichas** de lo que se revisa, dos o tres.
+1. **Mirar la cosa real** en celular y en computadora, o el cambio completo si es código. Para una página con terminal, empieza por `scripts/mirar.mjs`. Para código, usa también [code-review](../matt/code-review/GUIA.md).
+2. **Abrir las fichas** de lo que se revisa, una o dos.
 3. **Intentar romperlo.** En una página: enviar vacío, texto larguísimo, recargar a la mitad, sin conexión, solo con teclado, con «reducir movimiento». En un texto o un plan: huecos, contradicciones y casos raros. Lo que envía datos se prueba en una copia o con los envíos cortados, porque un pedido falso le llega a alguien.
 4. **Buscar relleno** con la lista de abajo.
 5. **Reproducir cada hallazgo.** El que no se pudo reproducir se marca «sin comprobar» y dice qué faltó.

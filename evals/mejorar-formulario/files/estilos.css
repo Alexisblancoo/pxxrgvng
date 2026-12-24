@@ -1,0 +1,18 @@
+:root { --lana: #f3ede2; --tinta: #2b2118; --teja: #a4452c; --niebla: #cfc4b2; --alerta: #8c1d18; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--lana); color: var(--tinta); font: 16px/1.5 Georgia, serif; }
+.cabecera { display: flex; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--niebla); }
+.cabecera a { color: var(--tinta); }
+.marca { font-size: 22px; text-decoration: none; }
+.portada { padding: 48px 20px; }
+.portada h1 { margin: 0 0 8px; font-size: 38px; line-height: 1.1; }
+.prendas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 20px 40px; }
+.prendas article { border: 1px solid var(--niebla); padding: 14px; }
+.prendas h2 { margin: 0; font-size: 18px; }
+.pedido { padding: 32px 20px; border-top: 1px solid var(--niebla); }
+#orden { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+#orden input, #orden textarea { font: 13px Georgia, serif; padding: 4px; border: 1px solid var(--niebla); background: transparent; color: var(--tinta); outline: none; }
+#orden textarea { grid-column: 1 / -1; }
+#orden button { padding: 4px 10px; border: 0; background: var(--teja); color: var(--lana); }
+#aviso { grid-column: 1 / -1; margin: 0; color: var(--alerta); font-size: 12px; }
+.pie { padding: 20px; border-top: 1px solid var(--niebla); font-size: 14px; }

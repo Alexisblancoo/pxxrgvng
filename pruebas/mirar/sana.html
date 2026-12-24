@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zapatería Ronda</title>
+<style>
+  body { margin: 0; font: 16px/1.5 Arial, sans-serif; color: #222; background: #fff; }
+  main { padding: 16px; }
+  .salta { position: absolute; left: -9999px; }
+  .salta:focus { left: 16px; top: 16px; background: #fff; }
+  .menu a { display: inline-block; padding: 12px; }
+  .ancha { overflow-x: auto; }
+  .ancha table { width: 900px; }
+  .solo { display: block; width: 10px; height: 10px; margin: 60px; background: #333; }
+  .foto { position: relative; height: 200px; background: linear-gradient(#123, #456); }
+  .foto p { color: #fff; margin: 0; padding: 20px; }
+  .encima { position: relative; height: 80px; }
+  .encima img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .encima p { position: absolute; color: #fff; margin: 0; }
+  input, select { font-size: 16px; padding: 10px; }
+  button { font-size: 16px; padding: 12px; }
+  button:focus-visible { outline: none; box-shadow: 0 0 0 3px #1450a0; }
+  .cinta { overflow: hidden; }
+  .cinta div { display: flex; width: 2000px; }
+  .aparece { opacity: 0; transition: opacity .2s; }
+  .aparece.ya { opacity: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    .gira { animation: gira 1s linear infinite; }
+    .late { animation: late 1s infinite alternate; }
+  }
+  @keyframes late { from { opacity: .2; } }
+  @keyframes gira { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<!-- Página sin fallas, con trampas que un medidor apurado marcaría mal. -->
+<a class="salta" href="#contenido">Ir al contenido</a>
+<main id="contenido">
+  <h1>Zapatería Ronda</h1>
+  <nav class="menu"><a href="#precios">Precios</a><a href="#pedido">Pedido</a></nav>
+  <p>Un enlace <a href="#precios">dentro de una frase</a> puede ser bajito: la norma lo permite.</p>
+  <a class="solo" href="#pedido" aria-label="Ir al pedido"></a>
+  <div class="ancha" id="precios" tabindex="0" role="region" aria-label="Precios"><table><tr><th>Zapato</th><th>Precio</th></tr><tr><td>Mocasín</td><td>Bs 320</td></tr></table></div>
+  <div class="foto"><p>Texto blanco sobre un degradado: no se puede medir, y no se marca.</p></div>
+  <div class="encima"><img alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23123'/%3E%3C/svg%3E"><p>Texto blanco sobre una foto</p></div>
+  <div class="cinta"><div><span>Cinta que se corta a propósito y mide dos mil píxeles</span></div></div>
+  <form id="pedido">
+    <p><label for="nombre">¿Cómo te llamas?</label><br><input id="nombre" name="nombre" placeholder="Rosa Mamani" autofocus></p>
+    <p><label><input type="checkbox" name="caja"> Lo quiero con caja de regalo, por favor</label></p>
+    <button type="button" aria-label="Enviar el pedido"><svg width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg></button>
+    <button type="button" disabled style="color:#999">No disponible</button>
+  </form>
+  <div class="gira" aria-hidden="true">✳</div>
+  <p id="50%-menos"><a href="#50%-menos">Todo con cincuenta por ciento menos</a></p>
+  <p class="late">Texto que late</p>
+  <p class="aparece">Este párrafo aparece al bajar.</p>
+</main>
+<script>
+  const o = new IntersectionObserver((v) => v.forEach((x) => x.isIntersecting && x.target.classList.add('ya')));
+  document.querySelectorAll('.aparece').forEach((e) => o.observe(e));
+</script>
+</body>
+</html>

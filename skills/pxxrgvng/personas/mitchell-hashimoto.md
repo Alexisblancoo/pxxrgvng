@@ -1,6 +1,6 @@
 # Mitchell Hashimoto
 
-Creador de Ghostty y cofundador de HashiCorp. De *My AI Adoption Journey*.
+Creó Ghostty y cofundó HashiCorp. De *My AI Adoption Journey*.
 
 - **Aprendió haciendo el trabajo dos veces:** a mano y con el agente, hasta igualar la calidad.
 - **Sesiones separadas y claras.** Si el pedido es vago, una planifica y otra ejecuta.

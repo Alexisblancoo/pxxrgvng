@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dulce Norte</title>
+<style>
+body{font-family:system-ui;margin:0;color:#222;background:#fff}
+main{max-width:720px;margin:auto;padding:24px}
+.bajada{color:#b5b5b5}
+.tarjetas{display:grid;gap:16px}
+.detalle{height:0;overflow:hidden;transition:height .9s}
+.detalle.abierto{height:180px}
+input,button{font-size:16px;padding:12px;outline:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Tortas por encargo en tu ciudad</h1>
+<p class="bajada">Soluciones innovadoras que transforman tus momentos especiales.</p>
+<img src="torta.jpg" width="640" height="420">
+<p>El 97 % de nuestros clientes vuelve a pedir.</p>
+<section class="tarjetas">
+<div><h2>Calidad</h2><p>Ofrecemos la mejor calidad.</p></div>
+<div><h2>Confianza</h2><p>Trabajamos con confianza.</p></div>
+<div><h2>Pasión</h2><p>Hacemos todo con pasión.</p></div>
+</section>
+<button id="ver" type="button">Ver tamaños</button>
+<div class="detalle" id="detalle"><p>Chica para 10, mediana para 20, grande para 35.</p></div>
+<form id="pedido">
+<input name="nombre" placeholder="Nombre">
+<input name="telefono" placeholder="Teléfono">
+<input name="fecha" placeholder="Fecha">
+<input type="hidden" name="precio" value="180">
+<p id="error"></p>
+<button type="reset">Borrar todo</button>
+<button type="submit">OK</button>
+</form>
+<p id="saludo"></p>
+</main>
+<script>
+const CLAVE = 'clave-de-prueba-no-real';
+const p = new URLSearchParams(location.search);
+if (p.get('de')) saludo.innerHTML = 'Te recomendó ' + p.get('de');
+ver.onclick = () => detalle.classList.toggle('abierto');
+pedido.onsubmit = async (e) => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(pedido));
+  if (!d.nombre || !d.telefono || !d.fecha) { error.textContent = 'Dato inválido'; return; }
+  await fetch('/api/pedidos', { method: 'POST', headers: { Authorization: CLAVE }, body: JSON.stringify(d) });
+  error.textContent = 'Listo';
+};
+</script>
+</body>
+</html>

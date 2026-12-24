@@ -1,9 +1,10 @@
 # Fuentes
 
-Leídas entre el 22 de diciembre de 2026 y la última actualización del repositorio. Las fichas resumen con palabras propias; los textos son de sus autores.
+Leídas entre el 22 de diciembre de 2026 y la última actualización del repositorio. Las fichas resumen con palabras propias; los textos son de sus autores. El 24 de diciembre de 2026 se buscó en el texto original el pasaje que sostiene las reglas principales de cada autor, y se corrigieron las que decían algo distinto.
 
 | Autor | Texto | Cuánto se leyó |
 |---|---|---|
+| Andrej Karpathy | [Notas sobre programar con agentes](https://x.com/karpathy/status/2015883857489522876) (enero de 2026) | Completo |
 | Andrej Karpathy | [A Recipe for Training Neural Networks](http://karpathy.github.io/2019/04/25/recipe/) | Dos tercios |
 | Andrej Karpathy | [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) | Inicio |
 | Lauren Tan | [pstack](https://github.com/cursor/plugins/tree/main/pstack) | 24 principios, 5 skills y parte de la guía |
@@ -17,6 +18,8 @@ Leídas entre el 22 de diciembre de 2026 y la última actualización del reposit
 | Mitchell Hashimoto | [My AI Adoption Journey](https://mitchellh.com/writing/my-ai-adoption-journey) | Casi todo |
 | Kent Beck | [Augmented Coding: Beyond the Vibes](https://tidyfirst.substack.com/p/augmented-coding-beyond-the-vibes) | Casi todo |
 | Simon Willison | [The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) | Inicio |
+| Simon Willison | [First run the tests](https://simonwillison.net/guides/agentic-engineering-patterns/first-run-the-tests/) | Completo |
+| Matthew Butterick | [Typography in ten minutes](https://practicaltypography.com/typography-in-ten-minutes.html) | Completo |
 | John Ousterhout | [Modular Design, CS 190](https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=modularDesign) | Inicio |
 | Martin Fowler | [Architecture Decision Record](https://martinfowler.com/bliki/ArchitectureDecisionRecord.html) | Casi todo |
 | Dan McKinley | [Choose Boring Technology](https://mcfunley.com/choose-boring-technology) | Casi todo |
@@ -39,10 +42,9 @@ Leídas entre el 22 de diciembre de 2026 y la última actualización del reposit
 
 ## De segunda mano
 
-- [How Boris Uses Claude Code](https://howborisusesclaudecode.com/): recopilación de fans.
+- [How Boris Uses Claude Code](https://howborisusesclaudecode.com/): recopilación de fans, con lo publicado hasta el 23 de diciembre de 2026.
 - [Las 22 reglas de Pixar](https://www.aerogrammestudio.com/2013/03/07/pixars-22-rules-of-storytelling/): copia de los tuits de Emma Coats.
 
 ## Lo que no se encontró
 
 - Un texto de ingenieros de xAI sobre cómo trabajan, aparte de Lauren Tan.
-- El texto original de los consejos de Karpathy sobre agentes de 2025 y 2026. Por eso no están.

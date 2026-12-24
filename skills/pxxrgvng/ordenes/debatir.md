@@ -1,28 +1,34 @@
 # Debatir
 
-Para decisiones con más de una salida razonable: agregar algo, elegir tecnología, cambiar un diseño. El debate termina en una decisión.
-
-1. **La pregunta en una frase,** con lo que se quiere lograr y qué pasa si no se hace nada. «No hacer nada» siempre compite.
-2. **Los hechos.** Mira la página, el código o los datos antes de opinar.
-3. **Dos o tres posturas que de verdad choquen.** Elige métodos de [personas](../personas/) que lleven a respuestas distintas. Cada postura dice qué haría, qué gana, qué cuesta y qué dato la haría cambiar de idea.
-4. **El choque.** La única diferencia que decide. Si se puede medir o probar barato, se prueba en vez de discutir.
-5. **La decisión.** Una sola, con su razón y la señal que obligaría a revisarla.
-
-Las posturas son métodos, contados con tu voz. Si hay otras IAs disponibles y la persona acepta consultarlas, pide a cada una su respuesta sin mostrarle las demás.
-
-## Choques conocidos
-
-| Choque | Salida habitual |
-|---|---|
-| Tan: no frenar esperando a la persona. Osmani: la persona responde por lo que se publica | Avanza lo que se deshace; lo demás se pregunta |
-| Lopopolo: pocas trabas para unir cambios. Beck: se guarda solo en verde | Beck. Lopopolo aclara que lo suyo sería irresponsable con poco volumen |
-| Cherny: varias sesiones a la vez. Hashimoto: una con atención completa | Según cuánto puede revisar la persona y cuánta memoria tiene el equipo |
-| Kowalski: la animación bien hecha ayuda. Freiberg: quitó la suya y la herramienta se sintió más rápida | Se anima lo que se ve pocas veces |
-| Prototipo rápido o pruebas primero | Prototipo para descubrir qué hacer, pruebas para lo que se queda |
+Para decisiones con más de una salida razonable: agregar algo, elegir tecnología, cambiar un diseño.
 
 ## Qué se entrega
 
-> **Decisión:** una frase.
-> **Por qué:** el hecho que inclinó la balanza.
+La respuesta completa son estas líneas, unas 150 palabras, con la decisión primero:
+
+> **Decisión:** una frase que empieza por lo que hay que hacer.
+> **Por qué:** el dato de este proyecto que inclinó la balanza, con su número si lo hay.
+> **Lo que sí conviene hacer:** el problema real que apareció al mirar, y su arreglo más chico.
 > **Se pierde:** lo que la otra opción daba.
-> **Se revisa si:** la señal concreta.
+> **Se revisa si:** una señal con número y plazo.
+
+El camino hasta ahí es trabajo tuyo. Cuéntalo si la persona pide ver el debate.
+
+## Cómo se llega
+
+1. **Los hechos.** Mira los datos, la página o el código. Muchas veces la pregunta esconde otro problema: búscalo.
+2. **La opción de no hacer nada** siempre compite.
+3. **Dos posturas que de verdad choquen,** cada una con lo que gana, lo que cuesta y el dato que la haría cambiar de idea.
+4. **La diferencia que decide.** Si se puede medir o probar barato, se prueba.
+
+Para armar las posturas alcanza con dos fichas. Si las dos dicen lo mismo, arma tú la postura contraria:
+
+| Se discute | Fichas que ayudan |
+|---|---|
+| Tecnología nueva o conocida | [arquitectura](../areas/arquitectura.md) y [Lopopolo](../personas/ryan-lopopolo-openai.md) |
+| Rápido o a fondo | [Hashimoto](../personas/mitchell-hashimoto.md) y [Tan](../personas/lauren-tan.md) |
+| Cuánto dejarle a la IA | [Karpathy](../personas/andrej-karpathy.md) y [Cherny](../personas/boris-cherny-anthropic.md) |
+| Cambiar el diseño | [diseno](../areas/diseno.md) y [movimiento](../areas/movimiento.md) |
+| Guardar datos | [datos](../areas/datos.md) y [seguridad](../areas/seguridad.md) |
+
+Si hay otras IAs disponibles y la persona acepta consultarlas, pide a cada una su respuesta sin mostrarle las demás.

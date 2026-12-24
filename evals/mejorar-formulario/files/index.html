@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telar, ropa tejida</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="cabecera"><a class="marca" href="#">Telar</a><nav><a href="#prendas">Prendas</a> <a href="#pedido">Pedir</a></nav></header>
+
+<section class="portada">
+  <h1>Chompas tejidas a mano</h1>
+  <p>Se hacen a pedido y salen en siete días.</p>
+</section>
+
+<section id="prendas" class="prendas">
+  <article><h2>Chompa Puna</h2><p>Bs 380</p></article>
+  <article><h2>Chaleco Tolar</h2><p>Bs 260</p></article>
+  <article><h2>Gorro Salar</h2><p>Bs 90</p></article>
+</section>
+
+<section id="pedido" class="pedido">
+  <h2>Formulario de orden de compra</h2>
+  <form id="orden">
+    <input name="nombre" placeholder="Razón social / Nombre">
+    <input name="celular" placeholder="Contacto telefónico">
+    <input name="prenda" placeholder="SKU o ref. del ítem">
+    <input name="talla" placeholder="Talla (nomenclatura S-XL)">
+    <input name="zona" placeholder="Localidad de entrega">
+    <input name="nit" placeholder="NIT">
+    <input name="fax" placeholder="Fax">
+    <textarea name="nota" placeholder="Observaciones"></textarea>
+    <p id="aviso"></p>
+    <button type="reset">Limpiar</button>
+    <button type="submit">Procesar</button>
+  </form>
+</section>
+
+<footer class="pie"><p>Taller en Cochabamba. Atendemos de lunes a sábado.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

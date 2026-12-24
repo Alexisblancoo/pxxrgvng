@@ -1,6 +1,6 @@
 # Addy Osmani
 
-Ingeniero de Google; en su artículo cuenta que trabaja en Gemini. De *My LLM coding workflow going into 2026*.
+Trabaja en Anthropic, en Claude Code, después de más de 14 años en Google, según su sitio. De *My LLM coding workflow going into 2026*, que escribió cuando estaba en Google.
 
 - **Especificación antes que código.** La IA le hace preguntas hasta aclarar los casos raros.
 - **Pedazos chicos.** Con saltos grandes, el resultado parece hecho por diez personas que no se hablaron.

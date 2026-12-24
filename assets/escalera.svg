@@ -5,7 +5,7 @@
   <path d="M10 428V362H46V294H82V226H118V158H154V90H190V22H488" fill="none" stroke="#111" stroke-width="3"/>
   <text x="22" y="386" font-size="20" font-weight="700" fill="#111">1 Mirar</text><text x="22" y="408" font-size="16" fill="#333">¿Qué hay hoy, de verdad?</text>
   <text x="58" y="318" font-size="20" font-weight="700" fill="#111">2 Entender</text><text x="58" y="340" font-size="16" fill="#333">¿Qué se verá cuando esté bien?</text>
-  <text x="94" y="250" font-size="20" font-weight="700" fill="#111">3 Elegir</text><text x="94" y="272" font-size="16" fill="#333">De una a tres fichas, no la biblioteca</text>
+  <text x="94" y="250" font-size="20" font-weight="700" fill="#111">3 Elegir</text><text x="94" y="272" font-size="16" fill="#333">La ficha que mejor calce, no la biblioteca</text>
   <text x="130" y="182" font-size="20" font-weight="700" fill="#111">4 Fijar la prueba</text><text x="130" y="204" font-size="16" fill="#333">Corrida antes de tocar nada</text>
   <text x="166" y="114" font-size="20" font-weight="700" fill="#111">5 Cambiar poco</text><text x="166" y="136" font-size="16" fill="#333">Primero quitar, después agregar</text>
   <text x="202" y="46" font-size="20" font-weight="700" fill="#111">6 Probar y contar</text><text x="202" y="68" font-size="16" fill="#333">En la cosa real, con lo que faltó</text>

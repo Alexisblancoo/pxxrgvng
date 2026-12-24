@@ -45,12 +45,12 @@ Una página de pastelería con 14 fallos puestos a propósito. El mismo modelo, 
 | Palabras hasta saber qué hacer | 880 | 266 |
 | Términos técnicos en esa parte | 36 | 0 |
 
-La cabra no ve más fallos que un buen modelo: hace que los entiendas. Lo técnico va después, en una tabla para quien lo arregle, y el informe completo sale más largo. Es una prueba chica, de una página y un modelo. [Respuestas completas y límites](pruebas/README.md).
+La cabra no ve más fallos que un buen modelo: hace que los entiendas. Lo técnico va después, en una tabla para quien lo arregle, y el informe completo sale más largo. Es una prueba chica, de una página y un modelo, con la versión 1.0.0. También hay seis pedidos más con la 1.1.0, y ahí se ve que casi siempre gasta más tokens. [Respuestas completas y límites](pruebas/README.md).
 
 ## La escalera
 
 <p align="center">
-  <img src="assets/escalera.svg" width="560" alt="Seis peldaños: 1 mirar qué hay hoy de verdad, 2 entender qué se verá cuando esté bien, 3 elegir de una a tres fichas, 4 fijar la prueba y correrla antes de tocar nada, 5 cambiar poco, primero quitar y después agregar, 6 probar en la cosa real y contar lo que faltó.">
+  <img src="assets/escalera.svg" width="560" alt="Seis peldaños: 1 mirar qué hay hoy de verdad, 2 entender qué se verá cuando esté bien, 3 elegir la ficha que mejor calce, 4 fijar la prueba y correrla antes de tocar nada, 5 cambiar poco, primero quitar y después agregar, 6 probar en la cosa real y contar lo que faltó.">
 </p>
 
 Cada peldaño tiene una condición, y se sube cuando se cumple. En algo chico, toda la subida toma segundos. Si dos intentos con la misma idea fallan, se baja al 1.
@@ -61,11 +61,17 @@ Cada peldaño tiene una condición, y se sube cuando se cumple. En algo chico, t
 |---|---|
 | `/pxxrgvng <lo que quieras>` | Sube la escalera con tu tarea |
 | `/pxxrgvng revisar <qué>` | Intenta romperlo. Informa lo que pudo demostrar y no cambia nada |
-| `/pxxrgvng debatir <decisión>` | Enfrenta posturas y termina en **una** decisión, con la señal que obligaría a cambiarla |
+| `/pxxrgvng debatir <decisión>` | Responde con **una** decisión, el dato que la sostiene y la señal que obligaría a cambiarla |
 
 También entra sola cuando pides mejorar, diseñar, arreglar o revisar algo. Si la instalas como plugin, la orden es `/pxxrgvng:pxxrgvng`.
 
 ## Qué trae
+
+**Unos ojos.** [`mirar.mjs`](skills/pxxrgvng/scripts/mirar.mjs) abre tu página en celular y en computadora, saca capturas y anota lo que se puede medir: lo que se sale de la pantalla, textos que no se leen, botones chicos, enlaces muertos, teclado, errores. Después compara con lo de antes y dice si la computadora quedó idéntica. Usa el navegador que ya tienes; solo mira, no envía nada.
+
+```bash
+node skills/pxxrgvng/scripts/mirar.mjs mi-pagina.html
+```
 
 **14 fichas por tema.** Arquitectura, errores, comprobar, flujo entre agentes, textos y guiones, diseño, componentes, formularios, accesibilidad, movimiento, velocidad, datos, publicar y volver atrás, seguridad.
 
@@ -75,7 +81,7 @@ También entra sola cuando pides mejorar, diseñar, arreglar o revisar algo. Si 
 
 ## Por qué es tan corta
 
-El mapa tiene menos de mil palabras y cada ficha menos de cuatrocientas. La cabra abre de una a tres por tarea y deja el resto en el corral.
+El mapa tiene menos de mil palabras y cada ficha menos de cuatrocientas. La cabra abre una o dos por tarea y deja el resto en el corral.
 
 OpenAI cuenta que probó [un solo archivo gigante de instrucciones](https://openai.com/index/harness-engineering/) y falló. Anthropic explica que [el contexto es limitado](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) y que cargar de más empeora lo que el modelo recuerda. Una prueba automática impide que esto engorde.
 
@@ -94,7 +100,9 @@ OpenAI cuenta que probó [un solo archivo gigante de instrucciones](https://open
 
 **Otro agente:** copia [AGENTS.md](AGENTS.md) a tu proyecto. Es la versión de una página.
 
-La skill son textos. Los programas de `scripts/` sirven para mantener el repositorio, y la guía de errores de Matt Pocock incluye una plantilla que solo corre si la usas.
+La skill son textos y un programa, `mirar.mjs`, que pide Node 22 o más nuevo y Chrome, Edge, Brave o Chromium. Sin eso, lo demás funciona igual. La guía de errores de Matt Pocock incluye una plantilla que solo corre si la usas.
+
+**Si tienes muchas skills,** Claude Code recorta sus descripciones para que entren todas. Puedes darles más lugar con `"skillListingBudgetFraction": 0.02` en `~/.claude/settings.json`.
 
 ## Enséñale lo tuyo
 

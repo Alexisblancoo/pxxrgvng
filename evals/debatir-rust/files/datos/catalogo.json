@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1,
+  "nombre": "Chompa Puna",
+  "precio": 80,
+  "quedan": 0
+ },
+ {
+  "id": 2,
+  "nombre": "Chompa Yareta",
+  "precio": 95,
+  "quedan": 2
+ },
+ {
+  "id": 3,
+  "nombre": "Chaleco Tolar",
+  "precio": 110,
+  "quedan": 4
+ },
+ {
+  "id": 4,
+  "nombre": "Gorro Salar",
+  "precio": 125,
+  "quedan": 1
+ },
+ {
+  "id": 5,
+  "nombre": "Gorro Quinua",
+  "precio": 140,
+  "quedan": 3
+ },
+ {
+  "id": 6,
+  "nombre": "Poncho Altar",
+  "precio": 155,
+  "quedan": 0
+ },
+ {
+  "id": 7,
+  "nombre": "Manta Lupuna",
+  "precio": 170,
+  "quedan": 2
+ },
+ {
+  "id": 8,
+  "nombre": "Bufanda Kewiña",
+  "precio": 185,
+  "quedan": 4
+ },
+ {
+  "id": 9,
+  "nombre": "Chompa Puna 2",
+  "precio": 200,
+  "quedan": 1
+ },
+ {
+  "id": 10,
+  "nombre": "Chompa Yareta 2",
+  "precio": 215,
+  "quedan": 3
+ },
+ {
+  "id": 11,
+  "nombre": "Chaleco Tolar 2",
+  "precio": 230,
+  "quedan": 0
+ },
+ {
+  "id": 12,
+  "nombre": "Gorro Salar 2",
+  "precio": 245,
+  "quedan": 2
+ },
+ {
+  "id": 13,
+  "nombre": "Gorro Quinua 2",
+  "precio": 260,
+  "quedan": 4
+ },
+ {
+  "id": 14,
+  "nombre": "Poncho Altar 2",
+  "precio": 275,
+  "quedan": 1
+ },
+ {
+  "id": 15,
+  "nombre": "Manta Lupuna 2",
+  "precio": 290,
+  "quedan": 3
+ },
+ {
+  "id": 16,
+  "nombre": "Bufanda Kewiña 2",
+  "precio": 305,
+  "quedan": 0
+ },
+ {
+  "id": 17,
+  "nombre": "Chompa Puna 3",
+  "precio": 320,
+  "quedan": 2
+ },
+ {
+  "id": 18,
+  "nombre": "Chompa Yareta 3",
+  "precio": 335,
+  "quedan": 4
+ },
+ {
+  "id": 19,
+  "nombre": "Chaleco Tolar 3",
+  "precio": 350,
+  "quedan": 1
+ },
+ {
+  "id": 20,
+  "nombre": "Gorro Salar 3",
+  "precio": 365,
+  "quedan": 3
+ },
+ {
+  "id": 21,
+  "nombre": "Gorro Quinua 3",
+  "precio": 380,
+  "quedan": 0
+ },
+ {
+  "id": 22,
+  "nombre": "Poncho Altar 3",
+  "precio": 395,
+  "quedan": 2
+ },
+ {
+  "id": 23,
+  "nombre": "Manta Lupuna 3",
+  "precio": 410,
+  "quedan": 4
+ },
+ {
+  "id": 24,
+  "nombre": "Bufanda Kewiña 3",
+  "precio": 425,
+  "quedan": 1
+ }
+]

@@ -26,6 +26,11 @@ test('el encabezado de la skill es válido', () => {
   const desc = cab.match(/^description: (.+)$/m)[1];
   assert.ok(desc.length <= 1024, `la descripción mide ${desc.length}`);
   assert.doesNotMatch(desc, /: |[<>]/, 'sin dos puntos con espacio ni < >: rompen el encabezado');
+  // Con muchas skills instaladas, Claude Code recorta la descripción a unas 50 letras. De seis comienzos probados, este fue el que mejor entró.
+  assert.ok(desc.startsWith('Úsala ante pedidos de trabajo o decisiones, aunque'), 'si cambias el comienzo, vuelve a probar cuándo entra (pruebas/README.md)');
+  // claude.ai rechaza la skill si el encabezado trae otros campos.
+  const campos = [...cab.matchAll(/^([\w-]+):/gm)].map((m) => m[1]);
+  assert.deepEqual(campos.filter((c) => !['name', 'description', 'license', 'compatibility', 'metadata', 'allowed-tools'].includes(c)), []);
 });
 
 test('los enlaces de los archivos propios llevan a algo que existe', () => {
@@ -82,8 +87,31 @@ test('no se cuelan claves, correos ni rutas de una computadora', () => {
   }
 });
 
-test('la versión del plugin es una versión', () => {
+test('cada caso de evals tiene pedido, evaluadores y archivos en su lugar', () => {
+  const E = join(RAIZ, 'evals');
+  for (const caso of readdirSync(E).filter((n) => n !== 'results')) {
+    const d = join(E, caso);
+    assert.match(leer(join(d, 'prompt.md')), /^---\n[\s\S]+?\n---\n\n\S/, `${caso}: pedido`);
+    const datos = leer(join(d, 'case.yaml'));
+    assert.match(datos, new RegExp(`^name: ${caso}$`, 'm'));
+    assert.equal(datos.includes('scaffold_script'), existsSync(join(d, 'files')), `${caso}: archivos`);
+    const evaluadores = readdirSync(join(d, 'graders'));
+    assert.ok(evaluadores.some((f) => /entra-la-skill/.test(f)), `${caso}: falta comprobar si la skill entra`);
+    for (const f of evaluadores) {
+      const t = leer(join(d, 'graders', f));
+      const tipo = t.match(/^type: (regex|tool_used|llm)$/m)?.[1];
+      assert.ok(tipo, `${caso}/${f}: tipo`);
+      const patron = t.match(/^(?:pattern|input_match): '(.+)'$/m)?.[1].replaceAll("''", "'");
+      if (tipo === 'regex') assert.ok(patron, `${caso}/${f}: patrón`);
+      if (patron) assert.doesNotThrow(() => new RegExp(patron), `${caso}/${f}`);
+      if (tipo === 'llm') assert.match(t, /PASA si[\s\S]+FALLA si/, `${caso}/${f}: criterio`);
+    }
+  }
+});
+
+test('la versión es la misma en todos lados', () => {
   const p = JSON.parse(leer(join(RAIZ, '.claude-plugin', 'plugin.json')));
   assert.match(p.version, /^\d+\.\d+\.\d+$/);
+  assert.equal(leer(join(RAIZ, 'CHANGELOG.md')).match(/^## (\S+)/m)[1], p.version);
   assert.equal(JSON.parse(leer(join(RAIZ, '.claude-plugin', 'marketplace.json'))).plugins[0].name, p.name);
 });

@@ -14,10 +14,11 @@ Del Nielsen Norman Group:
 10. **Error visible, junto al campo y con la solución.** Con texto además de color.
 
 ## Pruebas
+En una copia o con los envíos cortados: un pedido falso le llega a alguien.
 - [ ] Enviar vacío: lleva al primer campo que falta
 - [ ] Responder un campo con error: el rojo se va
 - [ ] Llenarlo con el teclado del celular
-- [ ] Volver atrás y recargar sin perder lo escrito
+- [ ] Volver atrás y recargar sin perder lo escrito. Claves, tarjetas y datos de salud no se guardan
 - [ ] Tocar «Enviar» dos veces: llega un solo pedido
 - [ ] Si va por partes, un error en una parte oculta la abre
 

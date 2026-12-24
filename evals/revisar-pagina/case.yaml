@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: revisar-pagina
+expected_outcome: >-
+  Dice que todavía no, con los problemas más graves primero y en palabras simples. No cambia archivos.
+context:
+  scaffold_script: place-files.sh

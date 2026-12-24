@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telar, tienda</title>
+<style>
+body { margin: 0; padding: 20px; font: 16px/1.5 Georgia, serif; }
+#lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+button { min-height: 44px; padding: 0 14px; font: inherit; }
+</style>
+</head>
+<body>
+<h1>Telar</h1>
+<div id="filtros">
+  <button data-categoria="todo">Todo</button>
+  <button data-categoria="chompas">Chompas</button>
+  <button data-categoria="gorros">Gorros</button>
+</div>
+<div id="lista"></div>
+<h2>Tu carrito</h2>
+<ul id="carrito"></ul>
+<p>Total: Bs <span id="total">0</span></p>
+<script type="module" src="tienda.js"></script>
+</body>
+</html>

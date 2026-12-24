@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: textos-portada
+expected_outcome: >-
+  Textos concretos con los datos reales de la panadería, sin frases de relleno ni datos que no estén en DATOS.md.
+context:
+  scaffold_script: place-files.sh

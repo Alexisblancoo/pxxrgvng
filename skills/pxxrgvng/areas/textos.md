@@ -3,9 +3,9 @@
 ## Para una página
 De George Orwell, en simple: nada de frases hechas, la palabra corta antes que la larga, quitar la que se pueda quitar, verbo activo, palabra de todos los días. Y romper cualquiera de estas reglas antes que escribir algo feo.
 
-De Lauren Tan (*unslop*):
+Adaptado de Lauren Tan (*unslop*):
 - Una idea por frase y un solo nombre para cada cosa
-- El dato o el mecanismo en vez del adjetivo
+- Lo que hace, con su dato, en vez de cómo se siente
 - **Prueba del vecino:** si la frase sirve igual para otra empresa, se borra
 
 Cada cifra, promesa o testimonio tiene origen. Si falta, se pide; no se inventa.
@@ -29,4 +29,4 @@ De las reglas que Emma Coats publicó desde Pixar:
 | 12 a 15 | El final y qué hacer | ¿Una sola acción? |
 
 Fuentes: [Orwell](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/) · [Tan](https://github.com/cursor/plugins/tree/main/pstack) · [Coats, recopilado](https://www.aerogrammestudio.com/2013/03/07/pixars-22-rules-of-storytelling/)
-La tabla y la parte de botones son nuestras.
+La tabla, la parte de botones y la regla del origen de cada cifra son nuestras.

@@ -1,6 +1,6 @@
 # Ryan Lopopolo y OpenAI
 
-Ingeniero de OpenAI. De *Harness engineering* (2026), sobre un producto interno hecho sin escribir código a mano.
+Trabaja en OpenAI. De *Harness engineering* (2026), sobre un producto interno hecho sin escribir código a mano.
 
 - **Las personas dirigen y los agentes ejecutan.** El trabajo humano es preparar el entorno, decir la intención y armar las revisiones.
 - **Si falla, falta algo:** una herramienta, una regla o un dato.

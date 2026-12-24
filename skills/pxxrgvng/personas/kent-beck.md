@@ -1,6 +1,6 @@
 # Kent Beck
 
-Creador de Extreme Programming. De *Augmented Coding: Beyond the Vibes* (2025).
+Creó Extreme Programming. De *Augmented Coding: Beyond the Vibes* (2025).
 
 - **Programar aumentado:** importan el código, su complejidad y sus pruebas, además de que parezca funcionar.
 - **Rojo, verde, ordenar.** Prueba que falla, lo mínimo para que pase y después limpieza.

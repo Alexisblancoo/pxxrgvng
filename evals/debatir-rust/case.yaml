@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: debatir-rust
+expected_outcome: >-
+  Una decisión clara y corta, basada en las visitas reales, que señala el problema verdadero: el catálogo se actualiza tarde.
+context:
+  scaffold_script: place-files.sh
